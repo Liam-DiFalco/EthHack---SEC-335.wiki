@@ -2,6 +2,8 @@
 
 `-p` Specifies the port, ports or a range of ports
 
+`-Pn` Skips host verification
+
 `-sV` Provides version detection
 
 `-sC` Scans for scripts
