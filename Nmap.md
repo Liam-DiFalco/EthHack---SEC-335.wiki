@@ -4,11 +4,11 @@
 
 `-Pn` Skips host verification
 
-`-sV` Provides version detection
+`-sV` Provides software version detection
 
 `-sC` Scans for scripts
 
-`-O` OS detection
+`-O` Detects what port does what on what Operating system
 
 `--traceroute` adds a traceroute command to the output
 
