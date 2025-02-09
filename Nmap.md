@@ -27,3 +27,6 @@ Nmap Scan
     Uses grepable output (-oG -) and awk to extract IPs.
 
 `sudo nmap -sL 10.0.5.0/24 --dns-servers 10.0.5.22| awk -F '[()]' '/\(/ {print $1, $2}' | sed 's/Nmap scan report for //'`
+
+`sudo nmap -p 53 --open -Pn -n -oG dns-servers2.txt 10.0.5.0/24`
+
