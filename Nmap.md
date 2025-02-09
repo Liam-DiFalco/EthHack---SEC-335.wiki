@@ -16,6 +16,12 @@
 
 `-A` enables several flags including "-O", "-sV", "-sC", and --traceroute
 
+`--open` Only shows hosts that have port 53 open (i.e., DNS service is running on them).
+
+`-n` Skips DNS resolution
+
+`-oG` Outputs the scan results in grepable format
+
 
 ### Nmap Scripts
 
